@@ -2,7 +2,7 @@
   <img src="https://komarev.com/ghpvc/?username=rakibdipu&label=Profile%20views&color=0284c7&style=flat" alt="Profile Views" />
 </p>
 
-![MD Rakib Hassan Dipu](assets/banner.svg?v=3)
+![MD Rakib Hassan Dipu](assets/banner.png?v=4)
 
 <h1 align="center"><img height="40" alt="Snivy" src="assets/snivy.gif"/> Hi there, I'm <a href="https://linkedin.com/in/rakibhassandipu">MD Rakib Hassan Dipu</a> <img height="40" alt="Kyubey" src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif"/></h1>
 
