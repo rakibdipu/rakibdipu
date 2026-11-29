@@ -1,149 +1,209 @@
-<!-- ══════════════════════════════════════════════════════════════ -->
-<!--                     HERO BANNER & BRANDING                    -->
-<!-- ══════════════════════════════════════════════════════════════ -->
-<div align="center">
-  <a href="https://github.com/rakibdipu">
-    <img src="./assets/banner.svg?v=3" width="100%" alt="Rakib Hassan Dipu — Embedded Systems · Robotics · Edge AI" />
-  </a>
-</div>
-
-<!-- Dynamic Typing Animation -->
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&repeat=true&width=780&lines=Real-Time+Embedded+Systems+%26+Deterministic+FreeRTOS+%E2%9A%A1;Sensor+Fusion%2C+Vibration+FFT+DSP+%26+Edge+ML+%F0%9F%A7%A0;Autonomous+Agricultural+Robotics+with+ROS+%F0%9F%A4%96;Hardware-Software+Integration+%7C+PCB+to+Firmware+%F0%9F%94%8C;Engineering+Physical+Systems+that+Sense%2C+Compute+%26+Act+%F0%9F%8C%90"
-    alt="Typing Subtitle"
-  />
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=rakibdipu&label=Profile%20views&color=0284c7&style=flat" alt="Profile Views" />
 </p>
 
-<!-- Quick Navigation Action Bar -->
-<p align="center">
-  <a href="https://rakibdipu.github.io"><img src="https://img.shields.io/badge/Live%20Portfolio-rakibdipu.github.io-0284c7?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
-  &nbsp;
-  <a href="https://linkedin.com/in/rakibhassandipu"><img src="https://img.shields.io/badge/LinkedIn-rakibhassandipu-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  &nbsp;
-  <a href="mailto:rakibdipu007@gmail.com"><img src="https://img.shields.io/badge/Email-rakibdipu007-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  &nbsp;
-  <a href="https://codeforces.com/profile/Hard_lolly"><img src="https://img.shields.io/badge/Codeforces-Hard__lolly-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
-</p>
+![MD Rakib Hassan Dipu](assets/banner.svg?v=3)
 
-<!-- Identity & Academic Standing -->
-<p align="center">
-  <img src="https://img.shields.io/badge/Academic%20Standing-Level%204%20Term%201%20(4.1)-0f172a?style=flat&labelColor=1e293b&color=38bdf8" />
-  <img src="https://img.shields.io/badge/Degree-B.Sc.%20in%20IoT%20%26%20Robotics%20Engineering-0f172a?style=flat&labelColor=1e293b&color=818cf8" />
-  <img src="https://img.shields.io/badge/Institution-UFTB%20Bangladesh-0f172a?style=flat&labelColor=1e293b&color=34d399" />
-  <img src="https://img.shields.io/badge/Focus-Firmware%20%7C%20Edge%20AI%20%7C%20Robotics-0f172a?style=flat&labelColor=1e293b&color=c084fc" />
-</p>
+<h1 align="center"><img height="40" alt="Snivy" src="assets/snivy.gif"/> Hi there, I'm <a href="https://linkedin.com/in/rakibhassandipu">MD Rakib Hassan Dipu</a> <img height="40" alt="Kyubey" src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif"/></h1>
+
+<img align="right" hspace="30"
+     src="https://github.com/SankshipthShetty/SankshipthShetty/assets/99337968/2bd05422-3a3b-4d7c-94a1-7cdb584c09d7"
+     alt="Coding Desk Animation"
+     width="320"/>
+
+- **Role:** IoT, Embedded Firmware & Robotics Engineer <br>
+- **Education:** B.Sc. in IoT & Robotics Engineering — University of Frontier Technology, Bangladesh <br>
+- **Research:** First Author of **[IEEE RAAICON 2025](https://ieeexplore.ieee.org/document/11502258)** & **Taylor & Francis Books (ECCT 2026)** <br>
+- **Currently:** Engineering physical systems that sense, compute & act in real time <br>
+- **Honors:** Finalist at **[ImpactX 2026](https://github.com/rakibdipu/spirometer_Github)** (SmartSpiro) & 1st Runner-Up at **Hult Prize 2025** <br>
+- **Core Values:** Deterministic rigor, safety-critical clarity, and real-world physical impact <br>
+- **Contact:** [rakibdipu007@gmail.com](mailto:rakibdipu007@gmail.com) • Gazipur / Sylhet, Bangladesh <br>
+
+<br clear="right"/>
+<br>
+
+<details>
+<summary><b>A Perspective on Engineering & Resilience</b></summary>
+<br>
+
+**The Challenge:**
+> In safety-critical embedded systems and hardware engineering, there is no forgiving compiler once silicon meets reality. A single unhandled edge case or timing race condition can bring down an entire system.
+
+**The Philosophy:**
+> Deterministic rigor, fail-safe state machines, and continuous testing under physical constraints aren't just technical choices — they are what turn unpredictable real-world chaos into dependable systems that safeguard human lives.
+
+</details>
+
+<br>
 
 ---
 
-## ⚡ Engineering Summary
+## 🛠️ Tech Stack & Technical Skills:
 
-```yaml
-role: "IoT, Embedded Firmware & Robotics Engineer"
-education: "B.Sc. in IoT and Robotics Engineering — University of Frontier Technology, Bangladesh (UFTB)"
-core_focus:
-  - "Deterministic RTOS firmware & concurrent embedded state machines (ESP32-S3 / C++)"
-  - "Physical sensor fusion, on-chip vibration FFT DSP & RF Channel State Information (CSI)"
-  - "Autonomous mobile robotics with ROS Navigation & differential drive kinematics"
-  - "Edge machine learning deployment on resource-constrained microcontrollers"
-toolchain: "C/C++, FreeRTOS, ESP-IDF, Python, PyTorch, ROS, Altium Designer, EasyEDA, Linux"
-```
-
-I build systems that bridge physical hardware and intelligence — from schematic capture and multi-layer PCB routing to deterministic real-time firmware, digital signal processing, and low-latency cloud telemetry.
-
----
-
-## 🚀 Featured Engineering Projects
-
-### 🛰️ 1. Edge Sensing & Digital Twin Systems
-
-<p align="center">
-  <a href="https://github.com/rakibdipu/Bridge-SHM-DigitalTwin-Structural-Health-Monitoring">
-    <img src="https://img.shields.io/badge/Bridge%20SHM%20Digital%20Twin-ESP32--S3%20%7C%20FFT%20%7C%20MEMS%20%7C%203D%20Dashboard-38bdf8?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/rakibdipu/WiFi-CSI-Indoor-Localization-System">
-    <img src="https://img.shields.io/badge/WiFi%20CSI%20Localization-OFDM%20%7C%20Kalman%20%7C%20Random%20Forest-818cf8?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-- **Bridge Structural Health Monitoring (SHM):** Low-cost IoT structural monitoring using ESP32-S3 + MPU9250 MEMS. Performs real-time **1024-point on-chip FFT** vibration spectrum analysis, predictive micro-crack alerting, and renders an interactive 3D digital twin dashboard.
-- **Wi-Fi CSI Indoor Localization:** 100% privacy-preserving human presence localization using ESP32-S3 56-subcarrier OFDM RF sensing. Features Hampel & Butterworth filtering, Doppler feature extraction, Random Forest classification, and 2D Kalman Filter state estimation.
-
----
-
-### ⚡ 2. Safety-Critical RTOS & Bio-Telemetry Devices
-
-<p align="center">
-  <a href="https://github.com/rakibdipu/RTOS-Railway-Level-Crossing-Safety-System">
-    <img src="https://img.shields.io/badge/RTOS%20Railway%20Safety-FreeRTOS%20%7C%20ESP32--S3%20%7C%20FSM%20%7C%20ECCT%202026-38bdf8?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/rakibdipu/SmartSpiro-IoT-Spirometer">
-    <img src="https://img.shields.io/badge/SmartSpiro%20Spirometer-Edge%20ML%20%7C%20FVC%20%7C%20ImpactX%20Finalist-c084fc?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-- **RTOS Railway Level Crossing Platform:** Deterministic FreeRTOS implementation across dual-core ESP32-S3 with 6 prioritized concurrent tasks. Eliminates race conditions via atomic queues and enforces a fail-safe FSM gate control with dual-sensor obstacle validation. *(Accepted at ECCT 2026 / Taylor & Francis)*
-- **SmartSpiro IoT Spirometer:** Award-winning *(ImpactX 2026 Finalist)* clinical screening spirometer utilizing differential pressure sensing and on-device machine learning for early respiratory pattern classification (FVC, FEV1, PEF).
-
----
-
-### 🤖 3. Autonomous Robotics & Applied AI
-
-<p align="center">
-  <a href="https://github.com/rakibdipu/AgroBot-Autonomous-Agricultural-Robotics">
-    <img src="https://img.shields.io/badge/AgroBot%20Rover-ROS%20%7C%20move__base%20%7C%20NPK%20Telemetry%20%7C%20ESP32-34d399?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/rakibdipu/YouTube-Video-Summarizer">
-    <img src="https://img.shields.io/badge/AI%20Video%20Summarizer-Whisper%20%7C%20BART%20%7C%20CTranslate2%20int8-f59e0b?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
-
-- **AgroBot Autonomous Rover:** Field-deployable agricultural robot combining **ROS `move_base` autonomous row navigation** with an ESP32 differential drive controller, RS485 7-in-1 NPK soil telemetry, and precision spot irrigation actuation.
-- **Multimodal AI Video Summarizer:** High-performance video intelligence pipeline using Faster-Whisper (CTranslate2 int8) for 4–5× accelerated speech-to-text, BART abstractive summarization, and cross-platform native execution.
-
----
-
-## 🛠️ Technical Capabilities & Domain Pillars
-
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <h4>⚡ Firmware & Embedded Systems</h4>
-      <ul>
-        <li><b>Languages:</b> C, C++ (OOP, STL), Python, Embedded C</li>
-        <li><b>MCUs & SoCs:</b> ESP32-S3 (Dual-Core, Octal PSRAM), ESP32-CAM, ESP8266, STM32, Arduino</li>
-        <li><b>RTOS & Concurrency:</b> FreeRTOS — Task Priority, Queues, Mutex, Event Groups, Semaphores</li>
-        <li><b>Architecture:</b> Deterministic FSMs, ISR Callbacks, Watchdog Timers, Low-Power Sleep Modes</li>
-      </ul>
+      <h4>⚡ Embedded Systems & Deterministic RTOS</h4>
+      <p>
+        <img src="assets/icons/esp32.svg" height="38" width="38" alt="ESP32" />&nbsp;
+        <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,linux&perline=3" height="38" />&nbsp;
+        <img src="assets/icons/platformio.svg" height="38" width="38" alt="PlatformIO" />&nbsp;
+        <img src="assets/icons/mqtt.svg" height="38" width="38" alt="MQTT" />
+      </p>
+      <p>
+        <code>FreeRTOS</code> <code>ESP32-S3 / Dual-Core</code> <code>ESP-IDF</code> <code>Deterministic FSM</code> <code>Wi-Fi CSI (OFDM)</code> <code>RS-485 Modbus</code> <code>I2C / SPI / UART</code>
+      </p>
     </td>
     <td width="50%" valign="top">
-      <h4>📡 Protocols & Telemetry</h4>
-      <ul>
-        <li><b>Buses:</b> I²C, SPI, UART, RS-485 Modbus, ADC/DAC, PWM</li>
-        <li><b>Wireless & Networking:</b> Wi-Fi CSI (PHY-layer OFDM), BLE, MQTT, WebSockets, HTTP REST</li>
-        <li><b>Sensors & Modules:</b> SIM800L GSM/GPRS, MAX30102 PPG, MPU9250 MEMS, HC-SR04, PMS5003</li>
-      </ul>
+      <h4>🧠 Edge AI, DSP & Computer Vision</h4>
+      <p>
+        <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,scikitlearn,opencv&perline=4" height="38" />
+      </p>
+      <p>
+        <code>1024-pt On-Chip FFT</code> <code>2D Kalman Filter</code> <code>Hampel Filter</code> <code>Faster-Whisper (CTranslate2)</code> <code>BART Transformers</code> <code>Quantized Edge ML</code>
+      </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🧠 Edge AI, DSP & Machine Learning</h4>
-      <ul>
-        <li><b>Frameworks:</b> PyTorch, TensorFlow, Scikit-Learn, OpenCV</li>
-        <li><b>Signal Processing:</b> 1024-point on-chip FFT, Hampel Filtering, Butterworth Bandpass, 2D Kalman Filter</li>
-        <li><b>Edge Models:</b> Decision Trees, Random Forest, SVM (quantized for MCU fixed-point inference), CTranslate2 int8</li>
-      </ul>
+      <h4>💻 Programming Languages</h4>
+      <p>
+        <img src="https://skillicons.dev/icons?i=c,cpp,py,bash,ts,js&perline=6" height="38" />
+      </p>
+      <p>
+        <code>C</code> <code>C++ (OOP 2.0 / STL)</code> <code>Python</code> <code>Embedded C</code> <code>SQL</code> <code>Shell / Bash</code> <code>PHP</code>
+      </p>
     </td>
     <td width="50%" valign="top">
-      <h4>🤖 Robotics & Hardware Prototyping</h4>
-      <ul>
-        <li><b>Robotics:</b> ROS (Noetic / ROS 2), <code>move_base</code>, SLAM, Differential Drive PID, Kinematics</li>
-        <li><b>EDA & CAD:</b> EasyEDA, Altium Designer (Schematics & PCB Layout), SolidWorks</li>
-        <li><b>Dev Tools:</b> Linux (Ubuntu), Git, CMake, Docker, FastAPI, SQLite3, Cisco Packet Tracer</li>
-      </ul>
+      <h4>🤖 Robotics, Hardware EDA & Dev Tools</h4>
+      <p>
+        <img src="https://skillicons.dev/icons?i=ros,docker,git,githubactions,linux,fastapi,flask&perline=7" height="38" />
+      </p>
+      <p>
+        <code>ROS (move_base)</code> <code>Altium Designer</code> <code>EasyEDA (Multi-layer PCB)</code> <code>SolidWorks 3D CAD</code> <code>Docker</code> <code>CI/CD Actions</code> <code>Git</code>
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🚀 Featured Flagship Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🛰️ <a href="https://github.com/rakibdipu/Bridge-SHM-DigitalTwin-Structural-Health-Monitoring-">Bridge SHM & Digital Twin Platform</a></h3>
+      <p><b>IoT Structural Health Monitoring & Predictive Anomaly Detection</b></p>
+      <p>Industrial IoT monitoring system using ESP32-S3 and 9-DOF MEMS (MPU9250). Executes real-time <b>1024-point on-chip FFT</b> vibration DSP for predictive micro-crack alerting before visible structural deformation, integrated with an interactive 3D digital twin dashboard.</p>
+      <p>
+        <img src="https://img.shields.io/badge/ESP32--S3-Dual--Core-E7352C?style=flat-square&logo=espressif&logoColor=white" />
+        <img src="https://img.shields.io/badge/1024--pt%20FFT-On--Chip%20DSP-00599C?style=flat-square" />
+        <img src="https://img.shields.io/badge/MPU9250-9--DOF%20MEMS-blue?style=flat-square" />
+        <img src="https://img.shields.io/badge/3D%20Digital%20Twin-Dashboard-purple?style=flat-square" />
+        <img src="https://img.shields.io/badge/Python-Telemetry-3776AB?style=flat-square&logo=python&logoColor=white" />
+      </p>
+      <p>🔗 <a href="https://github.com/rakibdipu/Bridge-SHM-DigitalTwin-Structural-Health-Monitoring-"><b>View Repository</b></a> &bull; 🌐 <a href="https://rakibdipu.github.io"><b>Live Portfolio</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/rakibdipu/RTOS-Railway-Level-Crossing-Safety-System">RTOS Railway Level Crossing Platform</a></h3>
+      <p><b>Taylor & Francis Books (ECCT 2026) Published Architecture</b></p>
+      <p>Deterministic safety platform decoupling sensor acquisition, obstacle verification, gate motor actuation, and signaling across <b>6 prioritized FreeRTOS tasks</b> on ESP32-S3. Enforces an atomic FSM control with redundant fail-safe states tested under harsh environmental noise.</p>
+      <p>
+        <img src="https://img.shields.io/badge/FreeRTOS-Deterministic-00979D?style=flat-square" />
+        <img src="https://img.shields.io/badge/ESP32--S3-Dual--Core-E7352C?style=flat-square&logo=espressif&logoColor=white" />
+        <img src="https://img.shields.io/badge/Taylor%20%26%20Francis-Accepted-2088FF?style=flat-square" />
+        <img src="https://img.shields.io/badge/FSM-Zero--Latency-green?style=flat-square" />
+        <img src="https://img.shields.io/badge/C%2B%2B-Firmware-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+      </p>
+      <p>🔗 <a href="https://github.com/rakibdipu/RTOS-Railway-Level-Crossing-Safety-System"><b>View Repository</b></a> &bull; 📄 <a href="#-research--publications"><b>Paper Citation</b></a></p>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧠 <a href="https://github.com/rakibdipu/IoT-Panic-Attack-Detection-ASD">Assistive Panic Detection for ASD</a></h3>
+      <p><b>IEEE RAAICON 2025 First-Author Published Research</b></p>
+      <p>Assistive edge-health platform combining ESP32-CAM visual monitoring with non-intrusive physiological sensor fusion (MAX30102 HRV + Galvanic Skin Response). Deploys on-device ML classification and dual-channel GSM SMS / MQTT broker to trigger immediate caregiver rescue.</p>
+      <p>
+        <img src="https://img.shields.io/badge/IEEE%20Xplore-11502258-00629B?style=flat-square&logo=ieee&logoColor=white" />
+        <img src="https://img.shields.io/badge/ESP32--CAM-Computer%20Vision-red?style=flat-square" />
+        <img src="https://img.shields.io/badge/Bio--Telemetry-HRV%20%2B%20GSR-purple?style=flat-square" />
+        <img src="https://img.shields.io/badge/GSM%2FMQTT-Dual--Channel-orange?style=flat-square" />
+        <img src="https://img.shields.io/badge/Edge%20ML-Inference-green?style=flat-square" />
+      </p>
+      <p>🔗 <a href="https://github.com/rakibdipu/IoT-Panic-Attack-Detection-ASD"><b>View Repository</b></a> &bull; 📑 <a href="https://ieeexplore.ieee.org/document/11502258"><b>IEEE Xplore Paper</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🫁 <a href="https://github.com/rakibdipu/spirometer_Github">SmartSpiro — Intelligent IoT Spirometer</a></h3>
+      <p><b>ImpactX 2026 Global Innovation Finalist</b></p>
+      <p>Affordable edge diagnostic healthcare spirometer integrating differential pressure sensing and MCU-quantized machine learning classifiers. Delivers automated pulmonary function assessments (FVC, FEV1, PEF) with telehealth cloud sync for early respiratory risk screening.</p>
+      <p>
+        <img src="https://img.shields.io/badge/ImpactX%202026-Finalist%20%F0%9F%8F%85-yellow?style=flat-square" />
+        <img src="https://img.shields.io/badge/Edge%20ML-Spirometry-purple?style=flat-square" />
+        <img src="https://img.shields.io/badge/ESP32-Biomedical-E7352C?style=flat-square&logo=espressif&logoColor=white" />
+        <img src="https://img.shields.io/badge/Sensors-Differential%20Pressure-blue?style=flat-square" />
+        <img src="https://img.shields.io/badge/Telehealth-Cloud%20Sync-teal?style=flat-square" />
+      </p>
+      <p>🔗 <a href="https://github.com/rakibdipu/spirometer_Github"><b>View Repository</b></a> &bull; 🌐 <a href="https://rakibdipu.github.io"><b>Project Showcase</b></a></p>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📶 <a href="https://github.com/rakibdipu/WiFi-CSI-Indoor-Localization-System">Wi-Fi CSI Indoor Localization</a></h3>
+      <p><b>Privacy-Preserving RF Channel State Sensing Platform</b></p>
+      <p>Camera-free, 100% privacy-preserving human presence and indoor localization using ESP32-S3 56-subcarrier OFDM RF signals. Engineered Hampel & Butterworth noise filtering, Doppler shift feature extraction, Random Forest classification, and 2D Kalman Filter state estimation.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Wi--Fi%20CSI-OFDM%20PHY-38BDF8?style=flat-square" />
+        <img src="https://img.shields.io/badge/ESP32--S3-RF%20Sensing-E7352C?style=flat-square&logo=espressif&logoColor=white" />
+        <img src="https://img.shields.io/badge/Kalman%20Filter-2D%20Tracking-blue?style=flat-square" />
+        <img src="https://img.shields.io/badge/DSP-Hampel%20%26%20Butterworth-teal?style=flat-square" />
+        <img src="https://img.shields.io/badge/ML-Random%20Forest-green?style=flat-square" />
+      </p>
+      <p>🔗 <a href="https://github.com/rakibdipu/WiFi-CSI-Indoor-Localization-System"><b>View Repository</b></a> &bull; 📖 <a href="https://github.com/rakibdipu/WiFi-CSI-Indoor-Localization-System"><b>System Architecture</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌾 <a href="https://github.com/rakibdipu/AgroBot-Autonomous-Agricultural-Robotics">AgroBot Autonomous Rover</a></h3>
+      <p><b>Field-Deployable Agricultural Robot & NPK Telemetry</b></p>
+      <p>Field-tested mobile robotics platform integrating <b>ROS move_base</b> autonomous navigation between crop rows with an ESP32 differential-drive PID controller. Features RS-485 7-in-1 NPK soil nutrient telemetry, real-time environmental mapping, and precision spot irrigation.</p>
+      <p>
+        <img src="https://img.shields.io/badge/ROS-move__base-22314E?style=flat-square&logo=ros&logoColor=white" />
+        <img src="https://img.shields.io/badge/Kinematics-Differential%20Drive-green?style=flat-square" />
+        <img src="https://img.shields.io/badge/RS--485%20Modbus-7--in--1%20NPK-orange?style=flat-square" />
+        <img src="https://img.shields.io/badge/ESP32-PID%20Motor%20Control-red?style=flat-square" />
+        <img src="https://img.shields.io/badge/Autonomous-Navigation-teal?style=flat-square" />
+      </p>
+      <p>🔗 <a href="https://github.com/rakibdipu/AgroBot-Autonomous-Agricultural-Robotics"><b>View Repository</b></a> &bull; 🌐 <a href="https://rakibdipu.github.io"><b>Demo Video</b></a></p>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://github.com/rakibdipu/YouTube-video-Summarizer-">Multimodal AI Video Summarizer</a></h3>
+      <p><b>High-Throughput Speech Intelligence & BART Transformer</b></p>
+      <p>Full-stack multimodal video intelligence pipeline powered by Faster-Whisper with <b>CTranslate2 int8 quantization</b> (slashing transcription latency by 4–5×). Orchestrates Hugging Face BART semantic summarization, clickable timestamp navigation [mm:ss], and MD5 media caching.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Faster--Whisper-CTranslate2%20int8-00599C?style=flat-square" />
+        <img src="https://img.shields.io/badge/BART-facebook%2Fbart--large-yellow?style=flat-square" />
+        <img src="https://img.shields.io/badge/PyTorch-Inference-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+        <img src="https://img.shields.io/badge/Flask-Web%20API-000000?style=flat-square&logo=flask&logoColor=white" />
+        <img src="https://img.shields.io/badge/4--5x-Speedup-green?style=flat-square" />
+      </p>
+      <p>🔗 <a href="https://github.com/rakibdipu/YouTube-video-Summarizer-"><b>View Repository</b></a> &bull; 📖 <a href="https://github.com/rakibdipu/YouTube-video-Summarizer-"><b>Benchmarks & Docs</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🗺️ <a href="https://github.com/rakibdipu/Travel-Management-system">TravelBD — Dijkstra Routing Engine</a></h3>
+      <p><b>C++ OOP 2.0 Highway Navigation & Booking Platform</b></p>
+      <p>Highway shortest-path engine across 21 Bangladesh districts using Dijkstra's algorithm with dynamic waypoint reconstruction and fare optimization. Built in modular C++ OOP 2.0 with Strategy Pattern runtime polymorphism for digital payments and SVG route mapping.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C%2B%2B%20OOP%202.0-Design%20Patterns-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+        <img src="https://img.shields.io/badge/Graph%20Theory-Dijkstra-blue?style=flat-square" />
+        <img src="https://img.shields.io/badge/SQLite3-Persistence-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+        <img src="https://img.shields.io/badge/Strategy%20Pattern-Polymorphism-purple?style=flat-square" />
+        <img src="https://img.shields.io/badge/Payment-bKash%20%7C%20Nagad-green?style=flat-square" />
+      </p>
+      <p>🔗 <a href="https://github.com/rakibdipu/Travel-Management-system"><b>View Repository</b></a> &bull; 📖 <a href="https://github.com/rakibdipu/Travel-Management-system"><b>System Architecture</b></a></p>
     </td>
   </tr>
 </table>
@@ -228,40 +288,50 @@ I build systems that bridge physical hardware and intelligence — from schemati
 
 ---
 
-## 📊 Activity & Telemetry
+## 📊 GitHub Stats:
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=rakibdipu&theme=tokyonight&hide_border=true&stroke=38bdf8&ring=38bdf8&fire=c084fc&currStreakLabel=38bdf8&sideLabels=c0caf5&dates=c0caf5&background=0d1117" width="70%" />
+
+<img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rakibdipu&theme=github_dark&bg_color=0d1117&title_color=90CAF9&text_color=E3F2FD&border_color=1565C0&icon_color=4CAF50">
+<img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rakibdipu&theme=github_dark&bg_color=0d1117&title_color=90CAF9&text_color=E3F2FD&border_color=1565C0&icon_color=4CAF50">
+<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rakibdipu&theme=github_dark&bg_color=0d1117&title_color=90CAF9&text_color=E3F2FD&border_color=1565C0&icon_color=4CAF50">
+<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rakibdipu&theme=github_dark&bg_color=0d1117&title_color=90CAF9&text_color=E3F2FD&border_color=1565C0&icon_color=4CAF50">
+<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rakibdipu&theme=github_dark&bg_color=0d1117&title_color=90CAF9&text_color=E3F2FD&border_color=1565C0&icon_color=4CAF50&utcOffset=6">
+<img height="169em" src="https://streak-stats.demolab.com/?user=rakibdipu&background=0D1117&border=1565C0&stroke=1565C0&ring=4CAF50&fire=2196F3&currStreakNum=E3F2FD&sideNums=E3F2FD&currStreakLabel=90CAF9&sideLabels=90CAF9&dates=A5D6A7" alt="Rakib's Streak Stats" />
+
 </div>
 
+<br>
+
 <div align="center">
-  <img src="https://ghchart.rshah.org/38bdf8/rakibdipu" width="100%" alt="Rakib's GitHub Contribution Chart" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rakibdipu/rakibdipu/output/pacman-contribution-graph-dark.svg">
+    <img alt="Pacman Contribution Graph" src="https://raw.githubusercontent.com/rakibdipu/rakibdipu/output/pacman-contribution-graph.svg" width="100%">
+  </picture>
 </div>
 
 ---
 
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://rakibdipu.github.io">
-    <img src="https://img.shields.io/badge/Website-rakibdipu.github.io-38bdf8?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://linkedin.com/in/rakibhassandipu">
-    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="mailto:rakibdipu007@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Get%20in%20Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/rakibdipu?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+## 🤝 Let's Connect & Collaborate!
 
 <div align="center">
-  <img src="./assets/footer.svg?v=3" width="100%" alt="" />
-  <br/>
-  <sub><i>⚡ "The best engineers don't just write code — they engineer physical solutions that matter." ⚡</i></sub>
+
+<a href="https://linkedin.com/in/rakibhassandipu" target="_blank"><img src="assets/icons/linkedin.svg" height="55" alt="LinkedIn" /></a>
+&nbsp;
+<a href="mailto:rakibdipu007@gmail.com" target="_blank"><img src="assets/icons/gmail.svg" height="55" alt="Email" /></a>
+&nbsp;
+<a href="https://wa.me/8801734738311" target="_blank"><img src="assets/icons/whatsapp.svg" height="55" alt="WhatsApp" /></a>
+&nbsp;
+<a href="https://rakibdipu.github.io" target="_blank"><img src="assets/icons/globe.svg" height="55" alt="Portfolio Website" /></a>
+&nbsp;
+<a href="https://github.com/rakibdipu" target="_blank"><img src="assets/icons/github.svg" height="55" alt="GitHub" /></a>
+&nbsp;
+<a href="https://www.facebook.com/" target="_blank"><img src="assets/icons/facebook.svg" height="55" alt="Facebook" /></a>
+
 </div>
+
+<p align="center">
+  <img src="assets/footer.svg?v=3" width="100%" alt="" />
+  <br/>
+  <i>⚡ "Passionate about turning hardware signals into intelligent systems and clean code into real-world impact." ⚡</i>
+</p>
