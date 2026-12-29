@@ -292,12 +292,12 @@
 
 <div align="center">
 
-<img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rakibdipu&theme=github_dark&bg_color=0d1117&title_color=90CAF9&text_color=E3F2FD&border_color=1565C0&icon_color=4CAF50">
-<img height="158em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rakibdipu&theme=github_dark&bg_color=0d1117&title_color=90CAF9&text_color=E3F2FD&border_color=1565C0&icon_color=4CAF50">
-<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rakibdipu&theme=github_dark&bg_color=0d1117&title_color=90CAF9&text_color=E3F2FD&border_color=1565C0&icon_color=4CAF50">
-<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rakibdipu&theme=github_dark&bg_color=0d1117&title_color=90CAF9&text_color=E3F2FD&border_color=1565C0&icon_color=4CAF50">
-<img height="160em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rakibdipu&theme=github_dark&bg_color=0d1117&title_color=90CAF9&text_color=E3F2FD&border_color=1565C0&icon_color=4CAF50&utcOffset=6">
-<img height="169em" src="https://streak-stats.demolab.com/?user=rakibdipu&background=0D1117&border=1565C0&stroke=1565C0&ring=4CAF50&fire=2196F3&currStreakNum=E3F2FD&sideNums=E3F2FD&currStreakLabel=90CAF9&sideLabels=90CAF9&dates=A5D6A7" alt="Rakib's Streak Stats" />
+<img height="158" alt="GitHub Profile Details" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rakibdipu&theme=github_dark&bg_color=0d1117&title_color=90CAF9&text_color=E3F2FD&border_color=1565C0&icon_color=4CAF50">
+<img height="158" alt="GitHub Stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=rakibdipu&theme=github_dark&bg_color=0d1117&title_color=90CAF9&text_color=E3F2FD&border_color=1565C0&icon_color=4CAF50">
+<img height="160" alt="Repos per Language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=rakibdipu&theme=github_dark&bg_color=0d1117&title_color=90CAF9&text_color=E3F2FD&border_color=1565C0&icon_color=4CAF50">
+<img height="160" alt="Most Commit Language" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=rakibdipu&theme=github_dark&bg_color=0d1117&title_color=90CAF9&text_color=E3F2FD&border_color=1565C0&icon_color=4CAF50">
+<img height="160" alt="Productive Time" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rakibdipu&theme=github_dark&bg_color=0d1117&title_color=90CAF9&text_color=E3F2FD&border_color=1565C0&icon_color=4CAF50&utcOffset=6">
+<img height="169" src="https://streak-stats.demolab.com/?user=rakibdipu&background=0D1117&border=1565C0&stroke=1565C0&ring=4CAF50&fire=2196F3&currStreakNum=E3F2FD&sideNums=E3F2FD&currStreakLabel=90CAF9&sideLabels=90CAF9&dates=A5D6A7" alt="Rakib's Streak Stats" />
 
 </div>
 
@@ -306,6 +306,7 @@
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rakibdipu/rakibdipu/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rakibdipu/rakibdipu/output/pacman-contribution-graph.svg">
     <img alt="Pacman Contribution Graph" src="https://raw.githubusercontent.com/rakibdipu/rakibdipu/output/pacman-contribution-graph.svg" width="100%">
   </picture>
 </div>
