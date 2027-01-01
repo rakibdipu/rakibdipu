@@ -15,7 +15,7 @@
 - **Education:** B.Sc. in IoT & Robotics Engineering — University of Frontier Technology, Bangladesh <br>
 - **Research:** First Author of **[IEEE RAAICON 2025](https://ieeexplore.ieee.org/document/11502258)** & **Taylor & Francis Books (ECCT 2026)** <br>
 - **Currently:** Engineering physical systems that sense, compute & act in real time <br>
-- **Honors:** Finalist at **[ImpactX 2026](https://github.com/rakibdipu/spirometer_Github)** (SmartSpiro) & 1st Runner-Up at **Hult Prize 2025** <br>
+- **Honors:** Finalist at **[ImpactX 2026](https://github.com/rakibdipu/SmartSpiro-IoT-Spirometer)** (SmartSpiro) & 1st Runner-Up at **Hult Prize 2025** <br>
 - **Core Values:** Deterministic rigor, safety-critical clarity, and real-world physical impact <br>
 - **Contact:** [rakibdipu007@gmail.com](mailto:rakibdipu007@gmail.com) • Gazipur / Sylhet, Bangladesh <br>
 
@@ -93,7 +93,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🛰️ <a href="https://github.com/rakibdipu/Bridge-SHM-DigitalTwin-Structural-Health-Monitoring-">Bridge SHM & Digital Twin Platform</a></h3>
+      <h3>🛰️ <a href="https://github.com/rakibdipu/Bridge-SHM-DigitalTwin-Structural-Health-Monitoring">Bridge SHM & Digital Twin Platform</a></h3>
       <p><b>IoT Structural Health Monitoring & Predictive Anomaly Detection</b></p>
       <p>Industrial IoT monitoring system using ESP32-S3 and 9-DOF MEMS (MPU9250). Executes real-time <b>1024-point on-chip FFT</b> vibration DSP for predictive micro-crack alerting before visible structural deformation, integrated with an interactive 3D digital twin dashboard.</p>
       <p>
@@ -103,7 +103,7 @@
         <img src="https://img.shields.io/badge/3D%20Digital%20Twin-Dashboard-purple?style=flat-square" />
         <img src="https://img.shields.io/badge/Python-Telemetry-3776AB?style=flat-square&logo=python&logoColor=white" />
       </p>
-      <p>🔗 <a href="https://github.com/rakibdipu/Bridge-SHM-DigitalTwin-Structural-Health-Monitoring-"><b>View Repository</b></a> &bull; 🌐 <a href="https://rakibdipu.github.io"><b>Live Portfolio</b></a></p>
+      <p>🔗 <a href="https://github.com/rakibdipu/Bridge-SHM-DigitalTwin-Structural-Health-Monitoring"><b>View Repository</b></a> &bull; 🌐 <a href="https://rakibdipu.github.io"><b>Live Portfolio</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>⚡ <a href="https://github.com/rakibdipu/RTOS-Railway-Level-Crossing-Safety-System">RTOS Railway Level Crossing Platform</a></h3>
@@ -135,7 +135,7 @@
       <p>🔗 <a href="https://github.com/rakibdipu/IoT-Panic-Attack-Detection-ASD"><b>View Repository</b></a> &bull; 📑 <a href="https://ieeexplore.ieee.org/document/11502258"><b>IEEE Xplore Paper</b></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>🫁 <a href="https://github.com/rakibdipu/spirometer_Github">SmartSpiro — Intelligent IoT Spirometer</a></h3>
+      <h3>🫁 <a href="https://github.com/rakibdipu/SmartSpiro-IoT-Spirometer">SmartSpiro — Intelligent IoT Spirometer</a></h3>
       <p><b>ImpactX 2026 Global Innovation Finalist</b></p>
       <p>Affordable edge diagnostic healthcare spirometer integrating differential pressure sensing and MCU-quantized machine learning classifiers. Delivers automated pulmonary function assessments (FVC, FEV1, PEF) with telehealth cloud sync for early respiratory risk screening.</p>
       <p>
@@ -145,7 +145,7 @@
         <img src="https://img.shields.io/badge/Sensors-Differential%20Pressure-blue?style=flat-square" />
         <img src="https://img.shields.io/badge/Telehealth-Cloud%20Sync-teal?style=flat-square" />
       </p>
-      <p>🔗 <a href="https://github.com/rakibdipu/spirometer_Github"><b>View Repository</b></a> &bull; 🌐 <a href="https://rakibdipu.github.io"><b>Project Showcase</b></a></p>
+      <p>🔗 <a href="https://github.com/rakibdipu/SmartSpiro-IoT-Spirometer"><b>View Repository</b></a> &bull; 🌐 <a href="https://rakibdipu.github.io"><b>Project Showcase</b></a></p>
     </td>
   </tr>
 
@@ -180,7 +180,7 @@
 
   <tr>
     <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/rakibdipu/YouTube-video-Summarizer-">Multimodal AI Video Summarizer</a></h3>
+      <h3>⚡ <a href="https://github.com/rakibdipu/YouTube-Video-Summarizer">Multimodal AI Video Summarizer</a></h3>
       <p><b>High-Throughput Speech Intelligence & BART Transformer</b></p>
       <p>Full-stack multimodal video intelligence pipeline powered by Faster-Whisper with <b>CTranslate2 int8 quantization</b> (slashing transcription latency by 4–5×). Orchestrates Hugging Face BART semantic summarization, clickable timestamp navigation [mm:ss], and MD5 media caching.</p>
       <p>
@@ -190,7 +190,7 @@
         <img src="https://img.shields.io/badge/Flask-Web%20API-000000?style=flat-square&logo=flask&logoColor=white" />
         <img src="https://img.shields.io/badge/4--5x-Speedup-green?style=flat-square" />
       </p>
-      <p>🔗 <a href="https://github.com/rakibdipu/YouTube-video-Summarizer-"><b>View Repository</b></a> &bull; 📖 <a href="https://github.com/rakibdipu/YouTube-video-Summarizer-"><b>Benchmarks & Docs</b></a></p>
+      <p>🔗 <a href="https://github.com/rakibdipu/YouTube-Video-Summarizer"><b>View Repository</b></a> &bull; 📖 <a href="https://github.com/rakibdipu/YouTube-Video-Summarizer"><b>Benchmarks & Docs</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🗺️ <a href="https://github.com/rakibdipu/Travel-Management-system">TravelBD — Dijkstra Routing Engine</a></h3>
