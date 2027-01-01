@@ -4,23 +4,26 @@
 
 ![MD Rakib Hassan Dipu](assets/banner.png?v=4)
 
-<h1 align="center"><img height="40" alt="Snivy" src="assets/snivy.gif"/> <img height="42" alt="Iron Man" src="assets/ironman.gif"/> Hi there, I'm <a href="https://linkedin.com/in/rakibhassandipu">MD Rakib Hassan Dipu</a> <img height="42" alt="Wolverine" src="assets/wolverine.gif"/> <img height="40" alt="Kyubey" src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif"/></h1>
+<h2 align="center"><img height="32" alt="Snivy" src="assets/snivy.gif"/> <img height="32" alt="Iron Man" src="assets/ironman.gif"/> Hi there, I'm <a href="https://linkedin.com/in/rakibhassandipu">MD Rakib Hassan Dipu</a> <img height="32" alt="Wolverine" src="assets/wolverine.gif"/> <img height="32" alt="Kyubey" src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif"/></h2>
 
-<img align="right" hspace="30"
-     src="assets/profile-animation.gif"
-     alt="Coding Desk Animation"
-     width="320"/>
-
-- **Role:** IoT, Embedded Firmware & Robotics Engineer <br>
-- **Education:** B.Sc. in IoT & Robotics Engineering — University of Frontier Technology, Bangladesh <br>
-- **Research:** First Author of **[IEEE RAAICON 2025](https://ieeexplore.ieee.org/document/11502258)** & **Taylor & Francis Books (ECCT 2026)** <br>
-- **Currently:** Engineering physical systems that sense, compute & act in real time <br>
-- **Honors:** Finalist at **[ImpactX 2026](https://github.com/rakibdipu/SmartSpiro-IoT-Spirometer)** (SmartSpiro) & 1st Runner-Up at **Hult Prize 2025** <br>
-- **Core Values:** Deterministic rigor, safety-critical clarity, and real-world physical impact <br>
-- **Contact:** [rakibdipu007@gmail.com](mailto:rakibdipu007@gmail.com) • Gazipur / Sylhet, Bangladesh <br>
-
-<br clear="right"/>
-<br>
+<table>
+  <tr>
+    <td width="60%" valign="middle">
+      <ul>
+        <li><b>Role:</b> IoT, Embedded Firmware &amp; Robotics Engineer</li>
+        <li><b>Education:</b> B.Sc. in IoT &amp; Robotics Engineering — University of Frontier Technology, Bangladesh</li>
+        <li><b>Research:</b> First Author of <a href="https://ieeexplore.ieee.org/document/11502258"><b>IEEE RAAICON 2025</b></a> &amp; <b>Taylor &amp; Francis Books (ECCT 2026)</b></li>
+        <li><b>Currently:</b> Engineering physical systems that sense, compute &amp; act in real time</li>
+        <li><b>Honors:</b> Finalist at <a href="https://github.com/rakibdipu/SmartSpiro-IoT-Spirometer"><b>ImpactX 2026</b></a> (SmartSpiro) &amp; 1st Runner-Up at <b>Hult Prize 2025</b></li>
+        <li><b>Core Values:</b> Deterministic rigor, safety-critical clarity, and real-world physical impact</li>
+        <li><b>Contact:</b> <a href="mailto:rakibdipu007@gmail.com">rakibdipu007@gmail.com</a> • Gazipur / Sylhet, Bangladesh</li>
+      </ul>
+    </td>
+    <td width="40%" align="center" valign="middle">
+      <img src="assets/profile-animation.gif" alt="Coding Desk Animation" width="340"/>
+    </td>
+  </tr>
+</table>
 
 <details>
 <summary><b>A Perspective on Engineering & Resilience</b></summary>
